@@ -8,4 +8,4 @@ Teilnehmer: Chris Dutz, Gerd Aschemann, Niko Köbler, Jan Westerkamp, Falk Sippa
 
 ## Protokoll
 
-![Protokoll](/kickoff/kickoff.jpg)
+![Protokoll](/kickoff.jpg)
