@@ -8,4 +8,4 @@ Teilnehmer: Chris Dutz, Gerd Aschemann, Niko Köbler, Jan Westerkamp, Falk Sippa
 
 ## Protokoll
 
-![Protokoll](/kickoff.jpg)
+![Protokoll](https://raw.githubusercontent.com/wiki/jugda/dukecon_server/kickoff.jpg)
