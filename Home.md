@@ -1,2 +1,2 @@
 ## Meetings
-* [Kickoff](Kickoff)
+* [Kickoff](Kickoff) am 06.05.2015
