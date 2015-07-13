@@ -4,8 +4,8 @@ Legende:
 * :question:: Unbekannt
 * N/A: Not Available (nicht zutreffend/relevant)
 
-| Anforderung | Herkunft | HTML5-Client | Flex-Client | Meteor-Client | Anmerkungen |
-| ----------- | -------- | ------------ | ----------- | ------------- | ----------- |
+| Anforderung | Herkunft | HTML5-Client | Flex-Client | Meteor | Anmerkungen |
+| ----------- | -------- | ------------ | ----------- | ------ | ----------- |
 | Offline-Fähigkeit | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :white_check_mark: | :white_check_mark: | :white_check_mark: | - |
 | Responsive Design | [Brainstorming 2015-06-18](Brainstorming 2015-06-18) | :white_check_mark: | :white_check_mark: | :white_check_mark: | - |
 | Favoriten lokal | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :white_check_mark: | :white_check_mark: | - |
