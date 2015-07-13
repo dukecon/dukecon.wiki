@@ -19,3 +19,4 @@ Legende:
 | Trennung Sprecher-/Talk-Daten | [Brainstorming 2015-06-18](Brainstorming 2015-06-18) | :o2: | :o2: | :o2: | Anpassung Server-Schnittstelle nötig |
 | Farben und Icons für Tracks | [Brainstorming 2015-06-18](Brainstorming 2015-06-18) | :o2: | :white_check_mark: | :o2: | Erweiterung Server-Schnittstelle nötig (Metadaten, CSS-Generierung?) |
 | Datum der letzten Änderung | [Brainstorming 2015-06-18](Brainstorming 2015-06-18) | :o2: | :o2: | :o2: | Erweiterung Server-Schnittstelle nötig |
+| Refresh (per Button, später ggf. Automatisch) | TelKo 2015-07-13 | :o2: | :o2: | :o2: | - |
