@@ -10,8 +10,8 @@ Legende:
 | Responsive Design | [Brainstorming 2015-06-18](Brainstorming 2015-06-18) | :white_check_mark: | :white_check_mark: | :white_check_mark: | - |
 | Favoriten lokal | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :white_check_mark: | :white_check_mark: | - |
 | Synchronisation der Favoriten | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :o2: | :o2: | Benötigt Server-Schnittstelle + OAuth |
-| Android-Version | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :white_check_mark: | :question: | - |
-| iOS-Version | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :question: | :question: | - || Feedback zu Veranstaltungen (rot/gelb/grün) | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :o2: | :o2: | - |
+| Android-App | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :white_check_mark: | :question: | - |
+| iOS-App | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :question: | :question: | - || Feedback zu Veranstaltungen (rot/gelb/grün) | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :o2: | :o2: | - |
 | Rückmeldung zu Session-Wechseln | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :o2: | :o2: | - |
 | Twitter-Anbindung (#javaland) | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :o2: | :o2: | - |
 | Integration Community-Aktivitäten (JavaLand-Tour etc.) | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :o2: | :o2: | - |
