@@ -7,7 +7,7 @@ Legende:
 | Anforderung | Herkunft | HTML5-Client | Flex-Client | Meteor-Client | Anmerkungen |
 | ----------- | -------- | ------------ | ----------- | ------------- | ----------- |
 | Offline-Fähigkeit | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :white_check_mark: | :white_check_mark: | :white_check_mark: | - |
-| Responsive Design | Brainstorming 2015-06-18 | :white_check_mark: | :white_check_mark: | :white_check_mark: | - |
+| Responsive Design | [Brainstorming 2015-06-18](Brainstorming 2015-06-18) | :white_check_mark: | :white_check_mark: | :white_check_mark: | - |
 | Favoriten lokal | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :white_check_mark: | :white_check_mark: | - |
 | Synchronisation der Favoriten | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :o2: | :o2: | Benötigt Server-Schnittstelle + OAuth |
 | Android-Version | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :white_check_mark: | :question: | - |
@@ -16,6 +16,6 @@ Legende:
 | Twitter-Anbindung (#javaland) | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :o2: | :o2: | - |
 | Integration Community-Aktivitäten (JavaLand-Tour etc.) | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :o2: | :o2: | - |
 | Andere Formate: ICS | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | N/A | N/A | N/A | Rein Server-seitig |
-| Trennung Sprecher-/Talk-Daten | Brainstorming 2015-06-18 | :o2: | :o2: | :o2: | Anpassung Server-Schnittstelle nötig |
-| Farben und Icons für Tracks | Brainstorming 2015-06-18 | :o2: | :white_check_mark: | :o2: | Erweiterung Server-Schnittstelle nötig (Metadaten, CSS-Generierung?) |
-| Datum der letzten Änderung | Brainstorming 2015-06-18 | :o2: | :o2: | :o2: | Erweiterung Server-Schnittstelle nötig |
+| Trennung Sprecher-/Talk-Daten | [Brainstorming 2015-06-18](Brainstorming 2015-06-18) | :o2: | :o2: | :o2: | Anpassung Server-Schnittstelle nötig |
+| Farben und Icons für Tracks | [Brainstorming 2015-06-18](Brainstorming 2015-06-18) | :o2: | :white_check_mark: | :o2: | Erweiterung Server-Schnittstelle nötig (Metadaten, CSS-Generierung?) |
+| Datum der letzten Änderung | [Brainstorming 2015-06-18](Brainstorming 2015-06-18) | :o2: | :o2: | :o2: | Erweiterung Server-Schnittstelle nötig |
