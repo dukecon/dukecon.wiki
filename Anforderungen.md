@@ -19,5 +19,5 @@ Legende:
 | Bewertung des Talks (rot/gelb/grün) | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :white_check_mark: | :o2: | - || Rückmeldung zu Talk-Wechseln (mit kurzem Text) | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :o2: | :o2: | - |
 | Twitter-Anbindung (#javaland) | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :o2: | :o2: | - |
 | Integration Community-Aktivitäten (JavaLand-Tour etc.) | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | :o2: | :o2: | :o2: | - |
-| I18N (Englisch/Deutsch | [Initial] | :o2: | :o2: | :o2: | - |
+| I18N (Englisch/Deutsch) | [Initial] | :o2: | :white_check_mark: | :o2: | - |
 | Andere Formate: ICS | [Initial](https://docs.google.com/document/d/1aOzCBAvQcB_wgSoklzmkQWammf7JdYok8Z89hKorgLo/edit) | N/A | N/A | N/A | Rein Server-seitig |
