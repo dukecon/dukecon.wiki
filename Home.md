@@ -1,6 +1,8 @@
-# DukeCon
-* [Anforderungen](Anforderungen)
+# Dukecon
+Server und Apps für die Javaland Konferenz
 
-## Meetings
-* [Kickoff](Kickoff) am 06.05.2015
-* [Brainstorming 2015-06-18](Brainstorming-2015-06-18)
+# Feedback
+
+Rückmeldungen zur Javaland Talks Webseite bitte per Mail an feedback@dukecon.org oder direkt hier ein [Ticket erfassen](https://github.com/dukecon/dukecon/issues)!
+
+
