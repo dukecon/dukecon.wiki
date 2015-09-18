@@ -1,5 +1,5 @@
 # Dukecon
-Server und Apps für die Javaland Konferenz
+Server und Apps für die [Javaland Konferenz](http://javaland.eu). 
 
 # Feedback
 
